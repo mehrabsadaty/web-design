@@ -1,0 +1,248 @@
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+@media (min-width: 1025px) {
+    html {
+        font-size: 20px;
+    }
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contaner {
+        width: 1025px;
+        box-shadow: 0px 0px 15px rgba(2, 85, 51, 0.616);
+    }
+    .left {
+        width: 67%;
+    
+    }
+    
+    .events {
+        width: 33%;
+        height: 100%;
+    }
+    .mainphoto {
+        width: 100%;
+        height: 75%;
+    }
+    .button{
+        width: 100%;
+        height: 25%;
+    }
+    .buttonphoto {
+        width: 225px;
+        height: 100%;
+
+    }
+    img {
+        width: 100%;
+        height: 100%;
+    }
+    
+}
+@media (min-width: 601px) and (max-width: 1024px) {
+
+    html {
+        font-size: 15px;
+    }
+    .contaner {
+        width: 100vw;
+    }
+    .left {
+        width: 67%;
+    
+    }
+    
+    .events {
+        width: 33%;
+    }
+    .mainphoto {
+        width: 100%;
+        height: 75%;
+    }
+    
+}
+@media (max-width: 600px) {
+    html {
+        font-size: 10px;
+    }
+
+    .contaner {
+        width: 100vw;
+    }
+  
+
+    .left {
+        width: 100%;
+    
+    }
+    
+    .events {
+        width: 100%;
+        height: 800px;
+    }
+    .mainphoto {
+        width: 100%;
+        height: 60%;
+    }
+}
+.contaner {
+    /* width: 100vw; */
+    height: 100vh;
+    overflow-y: auto;
+
+}
+
+/* header bar setting ------------------------------------------------------------------------------------------*/
+
+.header {
+    width: 100%;
+    height: 10%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+
+
+}
+.logo{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    
+
+}
+.toolbar {
+    width: 45%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+/* end ---------------------------------------------------------------------*/
+
+/* content setting --------------------------------------------------------------------------------------- */
+
+.content {
+    width: 100%;
+    height: 90%;
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
+
+.left {
+
+}
+
+/* event setting --------------------------------------------------------------------- */
+
+.events {
+    height: 100%;
+    background-color: rgb(40, 114, 95);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+
+}
+.minicontaner {
+    width: 80%;
+    height: 90%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+
+    /* border: 1px solid red; */
+}
+
+
+
+.photo {
+    width: 100%;
+    height: max-content;
+    height: 25%;
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(../images/images1.jpg);
+    box-shadow: 0px 0px 15px black;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+}
+
+.readmore {
+    width: 100%;
+    height: 5%;
+    display: flex;
+    justify-content: end;
+}
+
+.a {
+    width: 40%;
+}
+
+button {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0 , 0);
+    border: 2px solid aliceblue;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+
+
+}   
+
+/* event setting end --------------------------------------------------------------------------*/
+
+/* .left setting ---------------------------------------------------------------------------------------- */
+
+.left {
+    height: 100%;
+    background-color: #05291f;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.mainphoto {
+
+    background-image: url(../images/photo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: center;
+}   
+
+.button {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.buttonphoto:hover {
+    
+ 
+}
