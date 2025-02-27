@@ -235,6 +235,7 @@ button {
     background-size: cover;
     background-position-x: center;
     background-position-y: center;
+    
 }   
 
 .button {
@@ -242,7 +243,6 @@ button {
     display: flex;
     flex-direction: row;
 }
-.buttonphoto:hover {
-    
- 
-}
+
+
+
